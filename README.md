@@ -64,7 +64,7 @@ Les versions exactes doivent être relevées dans la sortie de la cellule d’en
 6. Si KaggleHub demande une authentification, configurer les identifiants Kaggle dans l’environnement Colab de manière privée. Ne jamais ajouter `kaggle.json` au dépôt.
 7. Laisser les quatre expériences s’exécuter jusqu’à leur terme.
 
-Le notebook crée automatiquement les répertoires de sortie et les fichiers de résultats dans `cnn-animals10-AlyCotoNdour/` sur Google Drive. Les checkpoints `.pth` sont conservés dans un dossier local `checkpoints/` et ne doivent pas être envoyés sur GitHub.
+Le notebook crée automatiquement les répertoires de sortie et les fichiers de résultats dans `Animals10_Projects/` sur Google Drive. Les checkpoints `.pth` sont conservés dans un dossier local `checkpoints/` et ne doivent pas être envoyés sur GitHub.
 
 ## 5. Protocole expérimental
 
