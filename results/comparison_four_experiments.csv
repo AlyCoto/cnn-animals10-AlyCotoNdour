@@ -1,0 +1,5 @@
+Expérience,Famille,Optimiseur,Learning rate,Paramètres entraînables,Meilleure époque,F1 macro validation,Durée (minutes)
+A1_CNN_SGD,CNN de zéro,SGD,0.01,391946,4,0.4005291038924659,18.510681156317393
+A2_CNN_Adam,CNN de zéro,Adam,0.001,391946,4,0.4325313999935312,18.595815523465475
+B1_ResNet18_SGD,Transfert ResNet-18,SGD,0.01,5130,2,0.9494459705327696,15.246728034814199
+B2_ResNet18_Adam,Transfert ResNet-18,Adam,0.001,5130,3,0.9546729931679646,19.286972574392955

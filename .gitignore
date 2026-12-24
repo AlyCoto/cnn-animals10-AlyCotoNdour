@@ -1,0 +1,31 @@
+# Données et téléchargements
+data/
+dataset/
+raw-img/
+*.zip
+
+# Identifiants et secrets
+kaggle.json
+.env
+.env.*
+
+# Checkpoints et modèles entraînés
+*.pt
+*.pth
+checkpoints/
+
+# Caches et fichiers temporaires
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.kaggle/
+
+# Environnements locaux
+.venv/
+venv/
+env/
+
+# Logs d'entraînement
+runs/
+wandb/

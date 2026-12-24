@@ -1,0 +1,6 @@
+{
+  "dataset_name": "Animals-10",
+  "dataset_source": "Kaggle: alessiocorrado99/animals10",
+  "status": "À générer après exécution du notebook",
+  "note": "Les valeurs réelles (date, nombre d'images, classes et environnement) sont enregistrées par le notebook."
+}

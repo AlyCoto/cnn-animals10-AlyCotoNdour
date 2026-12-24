@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs_max": 5,
+  "early_stopping_patience": 2,
+  "train_validation_test_split": "70/15/15 stratifié",
+  "classes": [
+    "Chien",
+    "Cheval",
+    "Éléphant",
+    "Papillon",
+    "Poule",
+    "Chat",
+    "Vache",
+    "Mouton",
+    "Araignée",
+    "Écureuil"
+  ],
+  "class_to_idx": {
+    "cane": 0,
+    "cavallo": 1,
+    "elefante": 2,
+    "farfalla": 3,
+    "gallina": 4,
+    "gatto": 5,
+    "mucca": 6,
+    "pecora": 7,
+    "ragno": 8,
+    "scoiattolo": 9
+  },
+  "device": "cuda",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "dataset_path": "/kaggle/input/animals10/raw-img",
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}
