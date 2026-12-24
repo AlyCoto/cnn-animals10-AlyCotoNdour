@@ -154,15 +154,4 @@ Les fichiers de résultats listés ci-dessus sont produits par l’exécution du
 - Les hyperparamètres comparés sont limités aux valeurs indiquées dans le tableau.
 - Une analyse plus poussée des erreurs et des classes visuellement proches pourrait améliorer l’interprétation.
 
-## 11. Vérification avant dépôt
-
-- [ ] Le notebook a été exécuté du début à la fin sans erreur.
-- [ ] Les quatre expériences ont terminé et leurs quatre historiques CSV sont présents.
-- [ ] `split.csv`, `class_to_idx.json` et `metadata.json` ont été générés.
-- [ ] Les tableaux de comparaison et de test final sont présents.
-- [ ] Les courbes d’apprentissage et les matrices de confusion sont exportées en PNG.
-- [ ] Les deux modèles retenus ont été évalués sur le même jeu de test.
-- [ ] Au moins cinq erreurs de classification ont été observées et commentées.
-- [ ] L’analyse et la conclusion utilisent les résultats réels.
-- [ ] Aucun dataset, fichier `kaggle.json`, checkpoint `.pt` / `.pth`, dossier `checkpoints/` ou cache n’est envoyé sur GitHub.
 
