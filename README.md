@@ -13,7 +13,6 @@ Ce projet compare deux approches de classification d’images sur le jeu de donn
 
 Pour chaque famille, deux optimiseurs sont comparés : SGD et Adam. Le F1-score macro sur la validation sert à sélectionner une configuration par famille. Les deux configurations retenues sont ensuite évaluées sur le jeu de test, qui n’intervient pas dans le choix des hyperparamètres.
 
-> **Important :** les résultats chiffrés ne sont volontairement pas renseignés dans ce README. Ils doivent être ajoutés après l’exécution complète du notebook. Aucune performance n’est supposée ou inventée.
 
 ## 2. Source et organisation du dataset
 
